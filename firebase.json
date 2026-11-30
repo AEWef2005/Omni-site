@@ -1,0 +1,53 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "PLACEHOLDERS.md",
+      "*-desktop.png",
+      "*-mobile.png"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "site": "omni-crane-diesel",
+    "redirects": [
+      {
+        "source": "/quote",
+        "destination": "/request-service",
+        "type": 301
+      },
+      {
+        "source": "/request-quote",
+        "destination": "/request-service",
+        "type": 301
+      },
+      {
+        "source": "/request-quote.html",
+        "destination": "/request-service",
+        "type": 301
+      },
+      {
+        "source": "/diesel-repair",
+        "destination": "/diesel-semi-repair",
+        "type": 301
+      },
+      {
+        "source": "/diesel-repair.html",
+        "destination": "/diesel-semi-repair",
+        "type": 301
+      },
+      {
+        "source": "/thanks",
+        "destination": "/thank-you",
+        "type": 301
+      },
+      {
+        "source": "/thanks.html",
+        "destination": "/thank-you",
+        "type": 301
+      }
+    ]
+  }
+}

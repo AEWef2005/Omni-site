@@ -1,0 +1,18 @@
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+*service-account*.json
+credentials.json
+google-services.json
+
+# Firebase cache and leftovers
+.firebase/
+*.zip
+*.pre.*
+*.bak
+*.bak-*
+*~
+node_modules/
+.DS_Store
