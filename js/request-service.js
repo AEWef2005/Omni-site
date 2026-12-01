@@ -200,7 +200,7 @@
       + "&body=" + encodeURIComponent(lines.join("\n"));
     window.location.href = url;
     window.setTimeout(function () {
-      window.location.href = "/thank-you.html";
+      window.location.href = "/thank-you";
     }, 600);
   });
 })();
